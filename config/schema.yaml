@@ -1,0 +1,32 @@
+TARGET_COLUMN: Attrition
+
+DROP_COLUMNS:
+  - EmployeeNumber
+  - EmployeeCount
+  - StandardHours
+  - Over18
+
+NUMERICAL_COLUMNS:
+  - Age
+  - DailyRate
+  - DistanceFromHome
+  - HourlyRate
+  - MonthlyIncome
+  - MonthlyRate
+  - NumCompaniesWorked
+  - PercentSalaryHike
+  - TotalWorkingYears
+  - TrainingTimesLastYear
+  - YearsAtCompany
+  - YearsInCurrentRole
+  - YearsSinceLastPromotion
+  - YearsWithCurrManager
+
+CATEGORICAL_COLUMNS:
+  - BusinessTravel
+  - Department
+  - EducationField
+  - Gender
+  - JobRole
+  - MaritalStatus
+  - OverTime
